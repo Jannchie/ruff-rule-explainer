@@ -1,3 +1,11 @@
+## v1.7.6
+
+v1.7.5...v1.7.6
+
+### :wrench: Chores
+
+- **rules**: update rules dataset for ruff 0.17.8 - By [github-actions[bot]](mailto:41898282+github-actions[bot]@users.noreply.github.com) in e7ac641
+
 ## v1.7.5
 
 v1.7.4...v1.7.5
